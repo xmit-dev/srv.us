@@ -82,7 +82,7 @@ We do not record any of your traffic.
 
 However, we log IPs & ports, SSH usernames & keys, connections, tunnels, and byte counts for up to 1 day.
 
-Those logs never leave the server, and are only ever used for operational purposes and to troubleshoot reported issues.
+We keep these logs on the server and use them only to operate the service, troubleshoot reported issues, help victims of abuse, or meet our legal obligations.
 
 We reserve the right to access your endpoint in the handling of abuse reports.
 
